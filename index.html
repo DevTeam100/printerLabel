@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Industrial Label System</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.0.3/misc/Farsi-Digits/font-face.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              industrial: {
+                900: '#121212',
+                800: '#1E1E1E',
+                700: '#2D2D2D',
+                600: '#3D3D3D',
+                accent: '#E6AC00',
+                accentHover: '#CC9900'
+              }
+            },
+            fontFamily: {
+              persian: ['Vazirmatn', 'Segoe UI', 'Tahoma', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { background-color: #121212; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: #1E1E1E; }
+      ::-webkit-scrollbar-thumb { background: #3D3D3D; border-radius: 4px; }
+      ::-webkit-scrollbar-thumb:hover { background: #E6AC00; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "path": "https://aistudiocdn.com/path@^0.12.7",
+    "electron": "https://aistudiocdn.com/electron@^39.2.4",
+    "fs": "https://aistudiocdn.com/fs@^0.0.1-security",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "os": "https://aistudiocdn.com/os@^0.1.2",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "child_process": "https://aistudiocdn.com/child_process@^1.0.2",
+    "qrcode": "https://aistudiocdn.com/qrcode@^1.5.4",
+    "serialport": "https://aistudiocdn.com/serialport@^13.0.0",
+    "jsbarcode": "https://aistudiocdn.com/jsbarcode@^3.12.1",
+    "buffer": "https://aistudiocdn.com/buffer@^6.0.3",
+    "url": "https://aistudiocdn.com/url@^0.11.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
